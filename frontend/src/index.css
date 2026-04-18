@@ -1,0 +1,73 @@
+@import "tailwindcss";
+
+@theme {
+    /* Rich Dark Theme Palette */
+    --color-background: 222 47% 11%;
+    /* #0f172a - Deep Slate */
+    --color-foreground: 210 40% 98%;
+    /* #f8fafc */
+
+    --color-card: 217 33% 17%;
+    /* #1e293b */
+    --color-card-foreground: 210 40% 98%;
+
+    --color-popover: 222 47% 11%;
+    --color-popover-foreground: 210 40% 98%;
+
+    --color-primary: 262 83% 58%;
+    /* #8b5cf6 - Violet */
+    --color-primary-foreground: 210 40% 98%;
+
+    --color-secondary: 215 25% 27%;
+    /* #334155 */
+    --color-secondary-foreground: 210 40% 98%;
+
+    --color-muted: 217 33% 17%;
+    --color-muted-foreground: 215 20% 65%;
+
+    --color-accent: 262 83% 58%;
+    --color-accent-foreground: 210 40% 98%;
+
+    --color-destructive: 0 62.8% 30.6%;
+    --color-destructive-foreground: 210 40% 98%;
+
+    --color-border: 217 33% 17%;
+    --color-input: 217 33% 17%;
+    --color-ring: 262 83% 58%;
+
+    --radius: 0.75rem;
+}
+
+/* Custom Utilities for Rich UI */
+body {
+    background-color: rgb(2, 6, 23);
+    /* Slate 950 */
+    background-image:
+        radial-gradient(at 0% 0%, rgba(139, 92, 246, 0.15) 0px, transparent 50%),
+        radial-gradient(at 100% 0%, rgba(16, 185, 129, 0.1) 0px, transparent 50%);
+    color: white;
+}
+
+.glass {
+    background: rgba(30, 41, 59, 0.7);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+}
+
+.card-gradient {
+    background: linear-gradient(145deg, rgba(30, 41, 59, 0.9), rgba(15, 23, 42, 0.9));
+}
+
+.text-gradient {
+    background: linear-gradient(to right, #a78bfa, #2dd4bf);
+    /* Violet to Teal */
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.glow-text {
+    text-shadow: 0 0 20px rgba(139, 92, 246, 0.5);
+}
